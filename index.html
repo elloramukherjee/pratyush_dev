@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRATYUSH — Centre for Development of the Downtrodden Children &amp; Women | Barasat</title>
+  <meta name="description" content="Pratyush is a non-political, non-profit grassroots organization in Barasat, West Bengal, devoted to the sustainable development of socially and economically challenged children and women." />
+  <meta name="theme-color" content="#115E59" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23115E59'/%3E%3Ccircle cx='32' cy='40' r='12' fill='%23D97706'/%3E%3Cpath d='M32 14v8M14 24l6 5M50 24l-6 5M8 40h8M48 40h8' stroke='%23FCD34D' stroke-width='4' stroke-linecap='round'/%3E%3Crect x='6' y='44' width='52' height='14' fill='%23115E59'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#F0FDFA', 100: '#CCFBF1', 200: '#99F6E4', 500: '#14B8A6',
+              600: '#0F766E', 700: '#115E59', 800: '#134E4A', 900: '#0B3B37'
+            },
+            accent: { DEFAULT: '#D97706', dark: '#B45309', light: '#FEF3C7', soft: '#FFFBEB' },
+            cream: '#FAF9F6'
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 1px 2px rgba(17,94,89,.06), 0 8px 24px -8px rgba(17,94,89,.15)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <style>
+    section[id] { scroll-margin-top: 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+    .dot-pattern {
+      background-image: radial-gradient(rgba(17,94,89,.12) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .fade-in { animation: fadeIn .35s ease both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .ray { transform-origin: 200px 250px; animation: glow 6s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    [data-lucide], svg.lucide { width: 1.25em; height: 1.25em; flex-shrink: 0; }
+    .nav-link[aria-current="true"] { color: #115E59; }
+    .nav-link[aria-current="true"]::after { transform: scaleX(1); }
+    .nav-link::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px;
+      background: #D97706; border-radius: 2px; transform: scaleX(0); transition: transform .25s ease;
+    }
+    .nav-link:hover::after { transform: scaleX(1); }
+  </style>
+</head>
+
+<body class="bg-cream font-sans text-stone-700 antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-brand-700 focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header id="site-header" class="sticky top-0 z-50 border-b border-transparent bg-cream/90 backdrop-blur-md transition-shadow">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <a href="#top" class="flex min-w-0 items-center gap-3" aria-label="Pratyush — back to top">
+        <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-700 shadow-soft" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="h-8 w-8">
+            <circle cx="32" cy="40" r="11" fill="#D97706" />
+            <path d="M32 15v8M15 25l6 5M49 25l-6 5M9 40h8M47 40h8" stroke="#FCD34D" stroke-width="4" stroke-linecap="round" />
+            <rect x="6" y="43" width="52" height="14" fill="#115E59" />
+            <path d="M14 47h36" stroke="#99F6E4" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="min-w-0">
+          <span class="block font-display text-lg font-extrabold leading-none tracking-wide text-brand-800">PRATYUSH</span>
+          <span class="mt-1 block max-w-[14rem] truncate text-[11px] italic leading-tight text-stone-500 sm:max-w-none">Centre for Development of the Downtrodden Children &amp; Women</span>
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-7 text-sm font-medium text-stone-600 lg:flex">
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#about">About</a></li>
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#programs">Programs &amp; Impact</a></li>
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#people">Our People</a></li>
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#help">How to Help</a></li>
+        <li><a class="nav-link relative transition-colors hover:text-brand-700" href="#donate">Donate &amp; Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <a href="#donate" class="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:bg-accent-dark focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/30 sm:inline-flex">
+          <i data-lucide="heart-handshake" aria-hidden="true"></i> Support a Child
+        </a>
+        <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl text-brand-800 transition hover:bg-brand-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 lg:hidden"
+          aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+          <i data-lucide="menu" id="menu-icon-open" aria-hidden="true"></i>
+          <i data-lucide="x" id="menu-icon-close" class="hidden" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden border-t border-stone-200 bg-cream lg:hidden">
+      <ul class="mx-auto flex max-w-7xl flex-col px-4 py-3 text-base font-medium text-stone-700 sm:px-6">
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#about">About</a></li>
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#programs">Programs &amp; Impact</a></li>
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#gallery">Gallery</a></li>
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#people">Our People</a></li>
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#help">How to Help</a></li>
+        <li><a class="mobile-link block rounded-lg px-3 py-3 hover:bg-brand-50 hover:text-brand-700" href="#donate">Donate &amp; Contact</a></li>
+        <li class="pt-2">
+          <a class="mobile-link flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 font-semibold text-white hover:bg-accent-dark" href="#donate">
+            <i data-lucide="heart-handshake" aria-hidden="true"></i> Support a Child
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="top" class="relative overflow-hidden" aria-labelledby="hero-title">
+      <div class="dot-pattern absolute inset-0 opacity-60" aria-hidden="true"></div>
+      <div class="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-accent/10 blur-3xl" aria-hidden="true"></div>
+      <div class="absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-brand-500/10 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-12 lg:px-8">
+        <div class="lg:col-span-7">
+          <p class="inline-flex items-start gap-2 rounded-2xl border border-brand-100 bg-white/80 px-4 py-2 text-xs font-medium text-brand-800 shadow-sm sm:text-sm">
+            <i data-lucide="map-pin" class="mt-0.5 text-accent" aria-hidden="true"></i>
+            <span>Taki Road, Gholarhat Kazipara, Barasat, North 24 Parganas, W. Bengal <span class="text-stone-500">(2 km from Chapadali More)</span></span>
+          </p>
+          <h1 id="hero-title" class="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-brand-900 sm:text-5xl lg:text-[3.4rem]">
+            Showing Poor Children &amp; Their Families the Way to a Life Full of <span class="relative whitespace-nowrap text-accent">Hope<svg class="absolute -bottom-2 left-0 w-full" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9c50-7 146-7 196 0" stroke="#D97706" stroke-width="3" fill="none" stroke-linecap="round" opacity=".45"/></svg></span> and Dignity
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
+            A non-political, non-profit grassroots organization devoted to the sustainable development of socially and economically challenged children and women in Barasat, West Bengal.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#help" class="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-accent-dark focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/30">
+              How You Can Help <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-brand-700 px-7 py-3 font-semibold text-brand-700 transition hover:bg-brand-700 hover:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/30">
+              <i data-lucide="map" aria-hidden="true"></i> Contact &amp; Visit Us
+            </a>
+          </div>
+          <dl class="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-stone-200 pt-6">
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-stone-500">Sponsor a child</dt>
+              <dd class="mt-1 font-display text-xl font-bold text-brand-800 sm:text-2xl">₹6,000<span class="text-sm font-medium text-stone-500">/yr</span></dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-stone-500">Program areas</dt>
+              <dd class="mt-1 font-display text-xl font-bold text-brand-800 sm:text-2xl">5</dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-stone-500">Status</dt>
+              <dd class="mt-1 font-display text-base font-bold leading-tight text-brand-800 sm:text-lg">Non-profit</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="lg:col-span-5">
+          <figure class="relative mx-auto max-w-md">
+            <div class="relative overflow-hidden rounded-[2rem] shadow-2xl ring-1 ring-brand-900/10">
+              <img src="images/music-class.jpg" width="1600" height="1033" fetchpriority="high"
+                alt="A music teacher plays the tabla while a group of girls sing along with a harmonium at the Pratyush centre"
+                class="aspect-[4/5] h-full w-full object-cover object-[30%_center] sm:aspect-[4/4.4]" />
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-900/70 via-transparent to-transparent" aria-hidden="true"></div>
+              <figcaption class="absolute bottom-4 right-4 rounded-full bg-black/40 px-3 py-1 text-xs font-medium text-white backdrop-blur">Music class at Pratyush</figcaption>
+            </div>
+            <div class="absolute -bottom-6 -left-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-soft ring-1 ring-stone-100 sm:-left-8">
+              <span class="grid h-10 w-10 place-items-center rounded-xl bg-accent-light text-accent-dark"><i data-lucide="book-open" aria-hidden="true"></i></span>
+              <span class="text-sm leading-tight"><strong class="block font-display text-brand-900">Free coaching &amp; books</strong><span class="text-stone-500">for every enrolled child</span></span>
+            </div>
+            <div class="absolute -right-3 -top-5 flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand-800 shadow-soft ring-1 ring-stone-100 sm:-right-6">
+              <i data-lucide="shield-check" class="text-brand-600" aria-hidden="true"></i> Non-political
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="bg-white py-20 md:py-28" aria-labelledby="about-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">About Us</p>
+            <h2 id="about-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">A grassroots promise, kept every single day.</h2>
+          </div>
+          <div class="space-y-4 text-lg leading-relaxed text-stone-600 lg:col-span-7">
+            <p><strong class="font-semibold text-brand-800">Pratyush</strong> is a non-political, non-profit making organization fully devoted to the struggle for sustainable development of socially and economically challenged children and their families.</p>
+            <p>We are situated 2 km away from the Chapadali More junction of Barasat town, North 24 Parganas, West Bengal — working directly within the community we serve.</p>
+          </div>
+        </div>
+
+        <div class="mt-12 grid gap-4 sm:grid-cols-5">
+          <figure class="relative overflow-hidden rounded-3xl sm:col-span-3">
+            <img src="images/educational-tour.jpg" width="1600" height="778" loading="lazy" alt="Pratyush children and members posing together during an educational tour" class="h-64 w-full object-cover sm:h-80" />
+            <figcaption class="absolute bottom-3 left-3 rounded-full bg-black/45 px-3 py-1 text-xs font-medium text-white backdrop-blur">On an educational tour</figcaption>
+          </figure>
+          <figure class="relative overflow-hidden rounded-3xl sm:col-span-2">
+            <img src="images/handicraft3-678x509.jpg" width="678" height="509" loading="lazy" alt="Handmade jute sandals, toys and decorations made at the Pratyush handicraft training centre" class="h-64 w-full object-cover sm:h-80" />
+            <figcaption class="absolute bottom-3 left-3 rounded-full bg-black/45 px-3 py-1 text-xs font-medium text-white backdrop-blur">Handicrafts made at our centre</figcaption>
+          </figure>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-3">
+          <article class="group rounded-3xl border border-stone-100 bg-cream p-8 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 text-white text-2xl transition group-hover:bg-accent"><i data-lucide="lamp-desk" aria-hidden="true"></i></span>
+            <h3 class="mt-6 font-display text-xl font-bold text-brand-900">Enlightenment through Education</h3>
+            <p class="mt-3 leading-relaxed text-stone-600">Removing financial and environmental barriers to schooling.</p>
+          </article>
+          <article class="group rounded-3xl border border-stone-100 bg-cream p-8 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 text-white text-2xl transition group-hover:bg-accent"><i data-lucide="palette" aria-hidden="true"></i></span>
+            <h3 class="mt-6 font-display text-xl font-bold text-brand-900">Holistic &amp; Cultural Growth</h3>
+            <p class="mt-3 leading-relaxed text-stone-600">Nurturing creativity, health, and curiosity beyond textbooks.</p>
+          </article>
+          <article class="group rounded-3xl border border-stone-100 bg-cream p-8 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 text-white text-2xl transition group-hover:bg-accent"><i data-lucide="users" aria-hidden="true"></i></span>
+            <h3 class="mt-6 font-display text-xl font-bold text-brand-900">Women &amp; Family Empowerment</h3>
+            <p class="mt-3 leading-relaxed text-stone-600">Fostering self-reliance, healthcare, and protection against oppression.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS ============ -->
+    <section id="programs" class="py-20 md:py-28" aria-labelledby="programs-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">Programs &amp; Achievements</p>
+          <h2 id="programs-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">Our Impact, across five areas of work</h2>
+          <p class="mt-4 text-lg text-stone-600">Select a program to see what we do on the ground.</p>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-12">
+          <!-- Tab list -->
+          <div class="lg:col-span-4">
+            <div role="tablist" aria-label="Program areas" aria-orientation="vertical" data-tabs="programs"
+              class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-2 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0">
+              <button role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="true" tabindex="0" class="prog-tab">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i><span>Education &amp; Literacy</span>
+              </button>
+              <button role="tab" id="tab-arts" aria-controls="panel-arts" aria-selected="false" tabindex="-1" class="prog-tab">
+                <i data-lucide="brush" aria-hidden="true"></i><span>Arts, Culture &amp; Mental Growth</span>
+              </button>
+              <button role="tab" id="tab-health" aria-controls="panel-health" aria-selected="false" tabindex="-1" class="prog-tab">
+                <i data-lucide="heart-pulse" aria-hidden="true"></i><span>Child Welfare &amp; Health</span>
+              </button>
+              <button role="tab" id="tab-women" aria-controls="panel-women" aria-selected="false" tabindex="-1" class="prog-tab">
+                <i data-lucide="sprout" aria-hidden="true"></i><span>Mothers &amp; Elder Sisters</span>
+              </button>
+              <button role="tab" id="tab-family" aria-controls="panel-family" aria-selected="false" tabindex="-1" class="prog-tab">
+                <i data-lucide="home" aria-hidden="true"></i><span>Family &amp; Community Support</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Panels -->
+          <div class="lg:col-span-8">
+            <div role="tabpanel" id="panel-edu" aria-labelledby="tab-edu" tabindex="0" class="prog-panel">
+              <header class="prog-head">
+                <span class="prog-kicker">For Children</span>
+                <h3 class="prog-title">Education &amp; Literacy</h3>
+              </header>
+              <div class="prog-photos">
+                <img src="images/study-session.jpg" width="1600" height="1200" loading="lazy" alt="Children sitting on the floor with school bags, studying from their books during a coaching class" class="sm:col-span-2" />
+                <img src="images/computer-class.jpg" width="900" height="1600" loading="lazy" alt="Girls gathered around a computer, learning together" />
+              </div>
+              <ul class="prog-list">
+                <li><i data-lucide="school" aria-hidden="true"></i><span>Encouraging illiterate children and dropouts to enroll in schools; covering monthly tuition fees, exam fees, and school uniforms.</span></li>
+                <li><i data-lucide="notebook-pen" aria-hidden="true"></i><span>Distributing free books, notebooks, pens, and pencils.</span></li>
+                <li><i data-lucide="presentation" aria-hidden="true"></i><span>Free coaching classes led by Pratyush members.</span></li>
+                <li><i data-lucide="lamp" aria-hidden="true"></i><span>Lantern-equipped <strong>“Reading Rooms”</strong> so children can study undisturbed during power cuts.</span></li>
+                <li><i data-lucide="library" aria-hidden="true"></i><span>Maintaining a small lending library (including storybooks) to build reading habits.</span></li>
+                <li><i data-lucide="clipboard-check" aria-hidden="true"></i><span>Regular progress evaluations via monthly, half-yearly, and annual exams.</span></li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-arts" aria-labelledby="tab-arts" tabindex="0" class="prog-panel" hidden>
+              <header class="prog-head">
+                <span class="prog-kicker">Beyond the Textbook</span>
+                <h3 class="prog-title">Arts, Culture &amp; Mental Growth</h3>
+              </header>
+              <div class="prog-photos">
+                <img src="images/educational-tour.jpg" width="1600" height="778" loading="lazy" alt="Pratyush children and members posing together during an educational tour" class="sm:col-span-2" />
+                <img src="images/bhorai-cover.jpg" width="799" height="1024" loading="lazy" alt="Cover of BHORAI, the children's magazine published by Pratyush" />
+              </div>
+              <ul class="prog-list">
+                <li><i data-lucide="palette" aria-hidden="true"></i><span>Free painting classes taught by a professional artist (with free drawing books, colors, pencils, and erasers).</span></li>
+                <li><i data-lucide="scissors" aria-hidden="true"></i><span>Creativity workshops in clay-modeling and paper-cutting.</span></li>
+                <li><i data-lucide="music" aria-hidden="true"></i><span>Music, dance, and recitation classes to foster rhythm and harmony.</span></li>
+                <li><i data-lucide="clapperboard" aria-hidden="true"></i><span>Weekly children's film screenings, magic shows, slide shows, and educational/recreational tours.</span></li>
+                <li><i data-lucide="puzzle" aria-hidden="true"></i><span>Intellectual growth activities: puzzle-solving, quizzes, intelligence tests, storytelling, nature study, drama, and scientific games.</span></li>
+                <li><i data-lucide="newspaper" aria-hidden="true"></i><span>Publishing a wall magazine (<strong>“USHA”</strong>) and a tri-monthly printed magazine (<strong>“BHORAI”</strong>) featuring children's writings.</span></li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-health" aria-labelledby="tab-health" tabindex="0" class="prog-panel" hidden>
+              <header class="prog-head">
+                <span class="prog-kicker">Care &amp; Wellbeing</span>
+                <h3 class="prog-title">Child Welfare &amp; Health</h3>
+              </header>
+              <div class="prog-photos">
+                <img src="images/community-gathering.jpg" width="1600" height="778" loading="lazy" alt="Children and adults gathered outdoors at a Pratyush community event" class="sm:col-span-3" />
+              </div>
+              <ul class="prog-list">
+                <li><i data-lucide="shirt" aria-hidden="true"></i><span>Distributing good-condition used garments, shoes, umbrellas, school bags, and toys.</span></li>
+                <li><i data-lucide="stethoscope" aria-hidden="true"></i><span>Providing first aid, full-fledged medical treatment when needed, and periodic nutritious food distribution.</span></li>
+                <li><i data-lucide="activity" aria-hidden="true"></i><span>Regular physical training and lessons on basic hygiene and cleanliness.</span></li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-women" aria-labelledby="tab-women" tabindex="0" class="prog-panel" hidden>
+              <header class="prog-head">
+                <span class="prog-kicker">Self-Reliance</span>
+                <h3 class="prog-title">Mothers &amp; Elder Sisters</h3>
+              </header>
+              <div class="prog-photos">
+                <img src="images/women-literacy.jpg" width="1600" height="778" loading="lazy" alt="Women seated around a table with notebooks during a literacy session" class="sm:col-span-2" />
+                <img src="images/handmade-bag.jpg" width="660" height="1152" loading="lazy" alt="A handmade macramé bag made at the handicraft training centre" />
+              </div>
+              <ul class="prog-list">
+                <li><i data-lucide="hand-coins" aria-hidden="true"></i><span>Vocational training in preparing handicraft and food products to build financial self-dependence.</span></li>
+                <li><i data-lucide="calculator" aria-hidden="true"></i><span>Literacy programs and elementary arithmetic to help manage daily household income and expenditure.</span></li>
+                <li><i data-lucide="baby" aria-hidden="true"></i><span>Training in basic childcare, hygiene, and cleanliness.</span></li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-family" aria-labelledby="tab-family" tabindex="0" class="prog-panel" hidden>
+              <header class="prog-head">
+                <span class="prog-kicker">Whole-Family Care</span>
+                <h3 class="prog-title">Family &amp; Community Support</h3>
+              </header>
+              <div class="prog-photos">
+                <img src="images/children-group.jpg" width="767" height="286" loading="lazy" alt="A large group of Pratyush children with members of the organisation" class="sm:col-span-3" />
+              </div>
+              <ul class="prog-list">
+                <li><i data-lucide="pill" aria-hidden="true"></i><span>Free medical treatment and free medicines for families.</span></li>
+                <li><i data-lucide="bed" aria-hidden="true"></i><span>Donation of blankets and good-condition second-hand garments.</span></li>
+                <li><i data-lucide="messages-square" aria-hidden="true"></i><span>Counseling and support to resolve diverse intra-family problems.</span></li>
+                <li><i data-lucide="shield" aria-hidden="true"></i><span>Active stand and intervention against any form of oppression of women in these families.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="bg-white py-20 md:py-28" aria-labelledby="gallery-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-2xl">
+            <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">Gallery</p>
+            <h2 id="gallery-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">Life at Pratyush</h2>
+          </div>
+          <p class="text-sm text-stone-500">Select a photo to view it larger.</p>
+        </div>
+        <ul id="gallery-grid" class="mt-10 columns-2 gap-4 md:columns-3 lg:columns-4 [&>li]:mb-4"></ul>
+      </div>
+    </section>
+
+    <!-- ============ HOW YOU CAN HELP ============ -->
+    <section id="help" class="bg-brand-800 py-20 text-brand-50 md:py-28" aria-labelledby="help-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-amber-300">How You Can Help</p>
+          <h2 id="help-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Every contribution lights a lantern somewhere.</h2>
+          <p class="mt-4 text-lg text-brand-100/80">Money, materials, time or a good word — each makes a real difference to a child in Barasat.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-2">
+          <!-- Sponsor a child (featured) -->
+          <article class="relative overflow-hidden rounded-3xl bg-accent p-8 text-white shadow-2xl lg:row-span-2 lg:p-10">
+            <svg class="absolute -right-10 -top-10 h-56 w-56 opacity-20" viewBox="0 0 200 200" aria-hidden="true">
+              <circle cx="100" cy="100" r="40" fill="#fff" />
+              <g stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M100 20v25M100 155v25M20 100h25M155 100h25M43 43l18 18M139 139l18 18M43 157l18-18M139 61l18-18" /></g>
+            </svg>
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-white/20 text-2xl"><i data-lucide="baby" aria-hidden="true"></i></span>
+            <h3 class="mt-6 font-display text-2xl font-bold">Sponsor a Child's Education</h3>
+            <p class="mt-3 max-w-md text-white/90">Bear the financial responsibility of one underprivileged child — schooling, books, uniforms, coaching and care.</p>
+            <p class="mt-8 font-display text-5xl font-extrabold tracking-tight sm:text-6xl">₹6,000<span class="text-2xl font-semibold text-white/80">.00</span></p>
+            <p class="mt-1 text-sm font-medium uppercase tracking-widest text-white/80">per child, per year</p>
+            <a href="#donate" class="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-accent-dark transition hover:bg-accent-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50">
+              See how to contribute <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Equipment accordion -->
+          <article class="rounded-3xl bg-brand-900/60 p-8 ring-1 ring-white/10">
+            <div class="flex items-center gap-4">
+              <span class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-600 text-xl text-white"><i data-lucide="package-open" aria-hidden="true"></i></span>
+              <h3 class="font-display text-xl font-bold text-white">Donate Equipment &amp; Supplies</h3>
+            </div>
+            <div class="mt-6 divide-y divide-white/10 rounded-2xl bg-white/5" data-accordion>
+              <div>
+                <h4>
+                  <button type="button" class="acc-btn" aria-expanded="true" aria-controls="acc-tech" id="accb-tech">
+                    <span class="flex items-center gap-3"><i data-lucide="monitor" aria-hidden="true"></i> Tech &amp; Office</span>
+                    <i data-lucide="chevron-down" class="acc-chev" aria-hidden="true"></i>
+                  </button>
+                </h4>
+                <div id="acc-tech" role="region" aria-labelledby="accb-tech" class="acc-panel">
+                  Computers, photocopy machines, printers, VCP, camera, tape recorder, binoculars, microscopes.
+                </div>
+              </div>
+              <div>
+                <h4>
+                  <button type="button" class="acc-btn" aria-expanded="false" aria-controls="acc-arts" id="accb-arts">
+                    <span class="flex items-center gap-3"><i data-lucide="music-2" aria-hidden="true"></i> Arts &amp; Vocational</span>
+                    <i data-lucide="chevron-down" class="acc-chev" aria-hidden="true"></i>
+                  </button>
+                </h4>
+                <div id="acc-arts" role="region" aria-labelledby="accb-arts" class="acc-panel" hidden>
+                  Musical instruments (Tabla, Harmonium, etc.) and sewing instruments for the handicraft training center.
+                </div>
+              </div>
+              <div>
+                <h4>
+                  <button type="button" class="acc-btn" aria-expanded="false" aria-controls="acc-ess" id="accb-ess">
+                    <span class="flex items-center gap-3"><i data-lucide="shopping-basket" aria-hidden="true"></i> Essentials</span>
+                    <i data-lucide="chevron-down" class="acc-chev" aria-hidden="true"></i>
+                  </button>
+                </h4>
+                <div id="acc-ess" role="region" aria-labelledby="accb-ess" class="acc-panel" hidden>
+                  Food items, educational equipment, and good-condition clothing/blankets.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="grid gap-6 sm:grid-cols-2">
+            <article class="rounded-3xl bg-brand-900/60 p-8 ring-1 ring-white/10">
+              <span class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-600 text-xl text-white"><i data-lucide="book-heart" aria-hidden="true"></i></span>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Sponsor Children's Magazines</h3>
+              <p class="mt-2 text-brand-100/80">Fund subscriptions to Bengali children’s magazines such as <em class="text-amber-200">Shuktara</em>, <em class="text-amber-200">Sandesh</em>, and <em class="text-amber-200">Shisumon</em>.</p>
+            </article>
+            <article class="rounded-3xl bg-brand-900/60 p-8 ring-1 ring-white/10">
+              <span class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-600 text-xl text-white"><i data-lucide="megaphone" aria-hidden="true"></i></span>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Volunteer &amp; Advocate</h3>
+              <ul class="mt-2 list-disc space-y-1 pl-5 text-brand-100/80 marker:text-amber-300">
+                <li>Join as an organization member</li>
+                <li>Help raise funds</li>
+                <li>Introduce Pratyush to other child-welfare organizations</li>
+                <li>Spread awareness of our achievements</li>
+                <li>Share suggestions to improve our efficiency</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DONATE ============ -->
+    <section id="donate" class="py-20 md:py-28" aria-labelledby="donate-title">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">Donate</p>
+          <h2 id="donate-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">How to Contribute</h2>
+          <p class="mt-4 text-lg text-stone-600">Give instantly with any UPI app, or bring books, instruments and supplies to our centre.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-5">
+
+          <!-- UPI card -->
+          <article class="relative overflow-hidden rounded-[2rem] bg-brand-800 p-6 text-brand-50 shadow-soft sm:p-10 lg:col-span-3" aria-labelledby="upi-title">
+            <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-600/40 blur-2xl" aria-hidden="true"></div>
+            <!-- PLACEHOLDER: replace the QR box with the real UPI QR image and fill in the UPI ID below -->
+            <div class="relative grid items-center gap-8 sm:grid-cols-[1fr_auto]">
+              <div>
+                <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-amber-200 ring-1 ring-white/15">
+                  <i data-lucide="zap" aria-hidden="true"></i> Fastest way to give
+                </span>
+                <h3 id="upi-title" class="mt-4 font-display text-2xl font-extrabold text-white sm:text-3xl">Pay with UPI</h3>
+                <p class="mt-2 text-brand-100/85">Google Pay, PhonePe, Paytm, BHIM — any UPI app works.</p>
+
+                <ol class="mt-6 space-y-3 text-sm">
+                  <li class="flex items-center gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent font-bold text-white">1</span> Open Google Pay or PhonePe</li>
+                  <li class="flex items-center gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent font-bold text-white">2</span> Scan the QR code or enter our UPI ID</li>
+                  <li class="flex items-center gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent font-bold text-white">3</span> Add “Pratyush donation” as the note</li>
+                </ol>
+              </div>
+
+              <div class="mx-auto w-full max-w-[13rem] rounded-3xl bg-white p-4 text-center shadow-xl">
+                <div class="grid aspect-square place-items-center rounded-2xl border-2 border-dashed border-stone-300 bg-cream text-xs text-stone-500" role="img" aria-label="UPI QR code — coming soon">
+                  <span><i data-lucide="qr-code" class="mx-auto mb-2 text-4xl text-stone-400" aria-hidden="true"></i>QR code<br />coming soon</span>
+                </div>
+                <p class="mt-3 text-[11px] font-semibold uppercase tracking-widest text-stone-500">Scan to pay</p>
+              </div>
+            </div>
+
+            <div class="relative mt-8 flex items-center justify-between gap-3 rounded-2xl bg-white/10 px-5 py-4 ring-1 ring-white/15">
+              <span class="min-w-0">
+                <span class="block text-xs font-semibold uppercase tracking-wider text-brand-200">UPI ID</span>
+                <span class="block truncate font-display text-lg font-semibold italic text-brand-100/60">To be added</span>
+              </span>
+              <i data-lucide="at-sign" class="text-xl text-brand-200/60" aria-hidden="true"></i>
+            </div>
+
+            <p class="relative mt-6 flex items-start gap-3 rounded-2xl bg-accent/15 px-5 py-4 text-sm text-amber-100 ring-1 ring-accent/30">
+              <i data-lucide="heart" class="mt-0.5 text-amber-300" aria-hidden="true"></i>
+              <span><strong class="text-white">₹6,000 a year</strong> covers one child’s schooling, books, uniform and coaching.</span>
+            </p>
+          </article>
+
+          <!-- In-kind card -->
+          <article class="flex flex-col rounded-[2rem] bg-white p-6 shadow-soft ring-1 ring-stone-100 sm:p-10 lg:col-span-2" aria-labelledby="inkind-title">
+            <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent-light text-xl text-accent-dark"><i data-lucide="gift" aria-hidden="true"></i></span>
+            <h3 id="inkind-title" class="mt-5 font-display text-2xl font-extrabold text-brand-900">Give in kind</h3>
+            <p class="mt-2 text-stone-600">Books, musical instruments, sewing machines, computers, clothes or blankets — please call or email a coordinator first so we can plan the drop-off.</p>
+
+            <div class="mt-6 rounded-2xl bg-cream p-4 ring-1 ring-stone-200">
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="mt-1 text-accent" aria-hidden="true"></i>
+                <address class="min-w-0 flex-1 not-italic text-sm leading-relaxed text-brand-900">
+                  Taki Road, Gholarhat Kazipara, Barasat, North 24 Parganas, West Bengal
+                </address>
+                <button type="button" class="copy-btn" data-copy="Pratyush, Taki Road, Gholarhat Kazipara, Barasat, North 24 Parganas, West Bengal, India" aria-label="Copy centre address"><i data-lucide="copy" aria-hidden="true"></i></button>
+              </div>
+              <div class="mt-3 flex items-start gap-3 border-t border-stone-200 pt-3 text-sm text-stone-600">
+                <i data-lucide="clock" class="mt-0.5 text-accent" aria-hidden="true"></i>
+                <span>Sat &amp; Sun · up to 11:00 AM, 5:00 – 10:00 PM</span>
+              </div>
+            </div>
+
+            <div class="mt-auto flex flex-col gap-3 pt-6 sm:flex-row lg:flex-col">
+              <a href="tel:+913325527728" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-brand-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-800 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/30">
+                <i data-lucide="phone" aria-hidden="true"></i> Call (033) 2552 7728
+              </a>
+              <a href="#contact" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full border-2 border-brand-700 px-5 py-2.5 text-sm font-semibold text-brand-700 transition hover:bg-brand-50 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/30">
+                Find a coordinator <i data-lucide="arrow-down" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PEOPLE ============ -->
+    <section id="people" class="bg-white py-20 md:py-28" aria-labelledby="people-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">Our People</p>
+          <h2 id="people-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">Leadership, Working Committee &amp; Well-Wishers</h2>
+          <p class="mt-4 text-lg text-stone-600">Pratyush is sustained by a community of educators, scientists, doctors and friends in India and abroad.</p>
+        </div>
+
+        <!-- Office bearers -->
+        <h3 class="mt-12 font-display text-sm font-bold uppercase tracking-widest text-stone-500">Executive Office Bearers</h3>
+        <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-5" id="office-bearers"></ul>
+
+        <!-- Directory -->
+        <div class="mt-14 rounded-3xl bg-cream p-4 ring-1 ring-stone-100 sm:p-8">
+          <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <div role="tablist" aria-label="Directory categories" data-tabs="people" class="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1"></div>
+            <div class="relative lg:w-72">
+              <label for="people-search" class="sr-only">Search names or roles</label>
+              <i data-lucide="search" class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400" aria-hidden="true"></i>
+              <input id="people-search" type="search" placeholder="Search names or roles…" autocomplete="off"
+                class="w-full rounded-full border border-stone-200 bg-white py-2.5 pl-11 pr-4 text-sm placeholder:text-stone-400 focus:border-brand-600 focus:outline-none focus:ring-4 focus:ring-brand-600/15" />
+            </div>
+          </div>
+          <div id="people-panel" role="tabpanel" tabindex="0" class="mt-6">
+            <p id="people-desc" class="text-sm text-stone-500"></p>
+            <p id="people-count" class="sr-only" aria-live="polite"></p>
+            <div id="people-list" class="mt-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="py-20 md:py-28" aria-labelledby="contact-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="font-display text-sm font-bold uppercase tracking-[.2em] text-accent">Contact &amp; Visit</p>
+          <h2 id="contact-title" class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">Come and see the work for yourself.</h2>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+          <!-- Address + hours -->
+          <div class="space-y-6 lg:col-span-1">
+            <article class="rounded-3xl bg-brand-800 p-8 text-brand-50">
+              <div class="flex items-center gap-3">
+                <i data-lucide="map-pin" class="text-2xl text-amber-300" aria-hidden="true"></i>
+                <h3 class="font-display text-lg font-bold text-white">Center Address</h3>
+              </div>
+              <address class="mt-4 not-italic leading-relaxed text-brand-100">
+                Taki Road, Gholarhat Kazipara,<br />Barasat, North 24 Parganas,<br />West Bengal<br />
+                <span class="text-sm text-brand-200/80">(2 km from Chapadali More)</span>
+              </address>
+              <button type="button" class="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 copy-trigger"
+                data-copy="Pratyush, Taki Road, Gholarhat Kazipara, Barasat, North 24 Parganas, West Bengal, India (2 km from Chapadali More)">
+                <i data-lucide="copy" aria-hidden="true"></i> Copy address
+              </button>
+            </article>
+
+            <article class="rounded-3xl bg-white p-8 shadow-soft ring-1 ring-stone-100">
+              <div class="flex items-center gap-3">
+                <i data-lucide="clock" class="text-2xl text-accent" aria-hidden="true"></i>
+                <h3 class="font-display text-lg font-bold text-brand-900">In-Person Visiting Hours</h3>
+              </div>
+              <p class="mt-3 font-semibold text-brand-800">Saturday &amp; Sunday</p>
+              <dl class="mt-3 space-y-2 text-stone-600">
+                <div class="flex justify-between gap-4 rounded-xl bg-cream px-4 py-2.5"><dt>Morning</dt><dd class="font-medium text-brand-900">Up to 11:00 AM</dd></div>
+                <div class="flex justify-between gap-4 rounded-xl bg-cream px-4 py-2.5"><dt>Evening</dt><dd class="font-medium text-brand-900">5:00 PM – 10:00 PM</dd></div>
+              </dl>
+            </article>
+          </div>
+
+          <!-- Contacts -->
+          <div class="space-y-6 lg:col-span-2">
+            <div class="grid gap-6 md:grid-cols-2">
+              <article class="rounded-3xl bg-white p-8 shadow-soft ring-1 ring-stone-100">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="building-2" class="text-2xl text-brand-600" aria-hidden="true"></i>
+                  <h3 class="font-display text-lg font-bold text-brand-900">General Enquiries</h3>
+                </div>
+                <ul class="mt-5 space-y-3" data-contacts>
+                  <li data-email="pratyushfriends@gmail.com" data-label="Email"></li>
+                  <li data-phone="03325527728" data-display="(033) 2552 7728" data-label="Landline"></li>
+                </ul>
+              </article>
+
+              <article class="rounded-3xl bg-accent-soft p-8 ring-1 ring-accent/20">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="user-round-check" class="text-2xl text-accent-dark" aria-hidden="true"></i>
+                  <h3 class="font-display text-lg font-bold text-brand-900">Direct Secretary Contact</h3>
+                </div>
+                <p class="mt-3 font-semibold text-brand-800">Dr. Aniruddha Chakraborty</p>
+                <ul class="mt-3 space-y-3" data-contacts>
+                  <li data-email="armchak@yahoo.com" data-label="Email"></li>
+                  <li data-phone="03325527728" data-display="033 2552 7728" data-label="Tel"></li>
+                </ul>
+                <p class="mt-3 flex items-start gap-2 text-sm text-accent-dark"><i data-lucide="info" class="mt-0.5" aria-hidden="true"></i> Please call up to 8:00 AM and after 9:30 PM.</p>
+              </article>
+            </div>
+
+            <div class="grid gap-6 md:grid-cols-2">
+              <article class="rounded-3xl bg-white p-8 shadow-soft ring-1 ring-stone-100">
+                <div class="flex items-center gap-3">
+                  <span class="rounded-md bg-brand-50 px-2 py-1 text-xs font-bold tracking-wider text-brand-700">IN</span>
+                  <h3 class="font-display text-lg font-bold text-brand-900">India Contact Coordinators</h3>
+                </div>
+                <ul class="mt-5 space-y-3" data-contacts>
+                  <li data-name="Monoranjan Pal" data-email="mano@isical.ac.in"></li>
+                  <li data-name="Tapas Majumdar" data-email="tapas.majumdar@in.ibm.com"></li>
+                  <li data-name="Tirthankar Ghosh" data-email="tirthankar.ghosh@in.pwc.com"></li>
+                </ul>
+              </article>
+
+              <article class="rounded-3xl bg-white p-8 shadow-soft ring-1 ring-stone-100">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="globe-2" class="text-2xl text-brand-600" aria-hidden="true"></i>
+                  <h3 class="font-display text-lg font-bold text-brand-900">International Coordinators</h3>
+                </div>
+                <ul class="mt-5 space-y-3" data-contacts>
+                  <li data-name="Dr. Sujay Dutta" data-email="sdatta@euclid.acs.NMU.EDU"></li>
+                  <li data-name="Dr. Subrata Kundu" data-email="kundu@gwis2.circ.gwu.edu"></li>
+                  <li data-name="Sri Nirupam Bosu" data-email="nkbasu@yahoo.com"></li>
+                  <li data-name="Dr. Ananda Sen" data-email="sen@vela.acs.oakland.edu"></li>
+                  <li data-name="Mahul Chakraborty" data-email="mahulchak@gmail.com"></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-brand-900 text-brand-100" aria-labelledby="footer-title">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:px-8">
+      <div>
+        <h2 id="footer-title" class="font-display text-2xl font-extrabold tracking-wide text-white">PRATYUSH</h2>
+        <p class="mt-1 text-sm italic text-brand-200">Centre for Development of the Downtrodden Children &amp; Women</p>
+        <p class="mt-4 max-w-sm text-sm leading-relaxed text-brand-100/80">A non-political, non-profit making grassroots organization working for the sustainable development of socially and economically challenged children and their families in Barasat, West Bengal.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3 class="font-display text-sm font-bold uppercase tracking-widest text-amber-300">Quick Links</h3>
+        <ul class="mt-4 grid grid-cols-2 gap-2 text-sm">
+          <li><a class="hover:text-white hover:underline" href="#about">About</a></li>
+          <li><a class="hover:text-white hover:underline" href="#programs">Programs &amp; Impact</a></li>
+          <li><a class="hover:text-white hover:underline" href="#gallery">Gallery</a></li>
+          <li><a class="hover:text-white hover:underline" href="#people">Our People</a></li>
+          <li><a class="hover:text-white hover:underline" href="#help">How to Help</a></li>
+          <li><a class="hover:text-white hover:underline" href="#donate">Donate</a></li>
+          <li><a class="hover:text-white hover:underline" href="#contact">Contact &amp; Visit</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3 class="font-display text-sm font-bold uppercase tracking-widest text-amber-300">Reach Us</h3>
+        <address class="mt-4 space-y-2 text-sm not-italic text-brand-100/80">
+          <p>Taki Road, Gholarhat Kazipara, Barasat,<br />North 24 Parganas, West Bengal</p>
+          <p><a class="hover:text-white hover:underline" href="mailto:pratyushfriends@gmail.com">pratyushfriends@gmail.com</a></p>
+          <p><a class="hover:text-white hover:underline" href="tel:+913325527728">(033) 2552 7728</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-brand-200/70 sm:flex-row sm:px-6 lg:px-8">
+        <p>&copy; <span id="year">2026</span> Pratyush CDCW. All rights reserved.</p>
+        <p>Non-political · Non-profit · Barasat, West Bengal</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" id="to-top" class="fixed bottom-5 right-5 z-40 grid h-12 w-12 translate-y-4 place-items-center rounded-full bg-brand-700 text-white opacity-0 shadow-soft transition hover:bg-brand-800 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/30 pointer-events-none" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <!-- Lightbox -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden
+    class="fixed inset-0 z-[70] flex flex-col items-center justify-center bg-stone-950/95 p-4">
+    <button type="button" id="lb-close" class="absolute right-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" aria-label="Close photo viewer"><i data-lucide="x" aria-hidden="true"></i></button>
+    <button type="button" id="lb-prev" class="absolute left-2 top-1/2 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 sm:left-6" aria-label="Previous photo"><i data-lucide="chevron-left" aria-hidden="true"></i></button>
+    <button type="button" id="lb-next" class="absolute right-2 top-1/2 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 sm:right-6" aria-label="Next photo"><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+    <figure class="flex max-h-full max-w-5xl flex-col items-center">
+      <img id="lb-img" src="" alt="" class="max-h-[80vh] w-auto rounded-xl object-contain" />
+      <figcaption id="lb-cap" class="mt-4 text-center text-sm text-stone-200"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-full bg-stone-900 px-5 py-3 text-sm font-medium text-white opacity-0 shadow-xl transition"></div>
+
+  <!-- Component styles (Tailwind @apply via text/tailwindcss) -->
+  <style type="text/tailwindcss">
+    .prog-tab {
+      @apply flex shrink-0 items-center gap-3 whitespace-nowrap rounded-2xl border border-stone-200 bg-white px-4 py-3 text-left text-sm font-semibold text-stone-600 transition lg:whitespace-normal lg:px-5 lg:py-4 lg:text-base;
+    }
+    .prog-tab:hover { @apply border-brand-200 text-brand-700; }
+    .prog-tab:focus-visible { @apply outline-none ring-4 ring-brand-600/20; }
+    .prog-tab[aria-selected="true"] { @apply border-brand-700 bg-brand-700 text-white shadow-soft; }
+    .prog-panel { @apply rounded-3xl bg-white p-6 shadow-soft ring-1 ring-stone-100 sm:p-10; }
+    .prog-panel:focus-visible { @apply outline-none ring-4 ring-brand-600/20; }
+    .prog-head { @apply border-b border-stone-100 pb-5; }
+    .prog-kicker { @apply text-xs font-bold uppercase tracking-[.2em] text-accent; }
+    .prog-title { @apply mt-1 font-display text-2xl font-extrabold text-brand-900 sm:text-3xl; }
+    .prog-list { @apply mt-6 grid gap-4 sm:grid-cols-2; }
+    .prog-photos { @apply mt-6 grid gap-3 sm:grid-cols-3; }
+    .prog-photos img { @apply h-56 w-full rounded-2xl object-cover sm:h-64; }
+    .prog-list li { @apply flex gap-3 rounded-2xl bg-cream p-4 leading-relaxed text-stone-700; }
+    .prog-list li > i, .prog-list li > svg { @apply mt-0.5 text-brand-600; }
+
+    .acc-btn { @apply flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white transition hover:bg-white/5 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-amber-300; }
+    .acc-btn[aria-expanded="true"] .acc-chev { transform: rotate(180deg); }
+    .acc-chev { @apply transition-transform text-amber-300; }
+    .acc-panel { @apply px-5 pb-5 pl-14 leading-relaxed text-brand-100/80; }
+
+    .copy-btn { @apply inline-grid h-9 w-9 shrink-0 place-items-center rounded-lg text-stone-500 transition hover:bg-brand-50 hover:text-brand-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600; }
+    .copy-btn-lg { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-800 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/30; }
+
+    .ppl-tab { @apply shrink-0 whitespace-nowrap rounded-full border border-stone-200 bg-white px-4 py-2 text-sm font-semibold text-stone-600 transition hover:border-brand-200 hover:text-brand-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/20; }
+    .ppl-tab[aria-selected="true"] { @apply border-brand-700 bg-brand-700 text-white; }
+    .ppl-count { @apply ml-1.5 rounded-full bg-black/10 px-1.5 py-0.5 text-[11px]; }
+  </style>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------- Data ---------- */
+      const officeBearers = [
+        { name: 'Nikhilesh Sengupta', role: 'President' },
+        { name: 'Dipak Chakraborty', role: 'Vice-President' },
+        { name: 'Dr. Aniruddha Chakraborty', role: 'Secretary & Founder', featured: true, photo: 'images/aniruddha-chakraborty.jpg' },
+        { name: 'Indra Sarkar', role: 'Assistant Secretary' },
+        { name: 'Kazi Abdul Qaiyum', role: 'Treasurer' }
+      ];
+
+      const directory = [
+        {
+          id: 'committee', label: 'Working Committee',
+          desc: 'Members of the Working Committee who guide Pratyush’s day-to-day programs.',
+          people: ['Rasheda Abedin', 'Shyamal Some', 'Sasthidas Sikdar', 'Partha Gupta', 'Anu Sarkar', 'Jhilam Debnath',
+            'Prof. J.K. Ghosh', 'Prof. B.K. Sinha', 'Prof. S.C. Bagchi', 'Prof. H. Sarbadhikary', 'Prof. P.P. Majumdar',
+            'Dr. Monoranjan Pal', 'Dr. S.S. Kolay', 'Dr. Amita Majumdar', 'Dr. Tapas Samanta', 'Dr. Ayanendra Nath Basu'
+          ].map(n => ({ name: n }))
+        },
+        {
+          id: 'isi', label: 'ISI Well-Wishers',
+          desc: 'Well-wishers and active participants — scientists and staff of the Indian Statistical Institute (ISI).',
+          footnote: '…and many others.',
+          people: ['Dr. Pradipta Banerjee', 'Dr. Debashis Goswami', 'Dr. Krishnendu Mukherjee', 'Prof. A.B. Gupta (Retd.)',
+            'Dr. Debashis Sengupta', 'Dr. Sarbani Palit', 'Dr. Amita Pal', 'Dr. B.B. Bhattacharya', 'Dr. Bimal Roy',
+            'Dr. Subhomoi Moitra', 'Dr. Anup Dewanji', 'Dr. Anjali Ghosh', 'Dr. Nabanita Das', 'Dr. Barun Mukherjee',
+            'Dr. Susmita Mukherjee', 'Dr. Snigdha Chakraborty', 'Dr. Dipankar Coondoo', 'Dr. Subir Bhandari',
+            'Rumela Sengupta', 'Dr. Arnab Chakraborty', 'Sri Kalpataru Burman', 'Dr. Diganta Mukherjee',
+            'Tirthankar Ghosh', 'Dr. Anindya Roy'
+          ].map(n => ({ name: n, tag: 'ISI' }))
+        },
+        {
+          id: 'civic', label: 'Medical & Civic',
+          desc: 'Medical and civic dignitaries from outside ISI who support our health and community work.',
+          people: [
+            { name: 'Dr. Baidyanath Mukherjee', role: 'General Physician & Renowned Social Worker' },
+            { name: 'Dr. Jharna Chattopadhyay', role: 'Gynecologist' },
+            { name: 'Dr. Jayanta Kr. Das', role: 'Skin Specialist' },
+            { name: 'Dr. Amarjyoti Gupta', role: 'Chest Specialist' },
+            { name: 'Dr. Buddhadev Dasgupta', role: 'Chest Specialist' },
+            { name: 'Dr. Gopeswar Mukherjee', role: 'General Physician' },
+            { name: 'Dr. Asoke Mukherjee', role: 'Homeopathy' },
+            { name: 'Dr. Tapas Biswas', role: 'Secretary' },
+            { name: 'Mr. Manob Sinha', role: 'IBM' },
+            { name: 'Smt. Anjana Sinha', role: 'Teacher' },
+            { name: 'Smt. Rumela Sengupta', role: 'IBM' },
+            { name: 'Sri Arunabha Sengupta', role: 'Computer Expert' },
+            { name: 'Shri Rabindra Nath Roy', role: 'Ex-Headmaster' },
+            { name: 'Shri Pranabes Sannyal', role: 'Former CCF' },
+            { name: 'Smt. Runa Bandyapadhyay', role: 'BARC' },
+            { name: 'Sri Debashis Roy' },
+            { name: 'Sri Saikat Sengupta' },
+            { name: 'Smt. Ellora Mukherjee' }
+          ]
+        },
+        {
+          id: 'intl', label: 'International Friends',
+          desc: 'Friends and supporters of Pratyush in the USA, the U.K. and Scotland.',
+          people: [
+            ...['Dr. Sujay Dutta', 'Dr. Kalpataru Barman', 'Dr. Ananda Sen', 'Dr. Mousumi Banerjee', 'Dr. Anupam Bose',
+              'Dr. Nirupam Bose', 'Dr. Shibabrata Roy', 'Smt. Rumela Sengupta', 'Dr. Nidhan Chowdhury', 'Dr. Vikas Kakkar',
+              'Dr. Nadir Akbar', 'Dr. Subrata Kundu', 'Dr. Sudeshna Basu', 'Shri Suman Biswas & Smt. Paramita Biswas',
+              'Mahul Chakraborty', 'Prof. Chitto Mukherjee'].map(n => ({ name: n, tag: 'USA' })),
+            { name: 'Dr. Indra Roy', tag: 'U.K.' },
+            { name: 'Dr. T.K. Sarkar', tag: 'Scotland' }
+          ]
+        }
+      ];
+
+      /* ---------- Helpers ---------- */
+      const $ = (s, el = document) => el.querySelector(s);
+      const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+      const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const initials = name => name.replace(/^(Dr\.|Prof\.|Sri|Shri|Smt\.|Mr\.)\s+/i, '').split(/\s+/).filter(w => /^[A-Za-z]/.test(w)).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+      const refreshIcons = () => { if (window.lucide) window.lucide.createIcons(); };
+
+      /* ---------- Toast + clipboard ---------- */
+      const toast = $('#toast');
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('opacity-0', 'translate-y-4');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-4'), 2200);
+      }
+      async function copyText(text) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text; ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.select();
+            document.execCommand('copy'); ta.remove();
+          }
+          showToast('Copied: ' + text);
+          return true;
+        } catch (e) {
+          showToast('Could not copy — please copy manually.');
+          return false;
+        }
+      }
+      document.addEventListener('click', async e => {
+        const btn = e.target.closest('[data-copy]');
+        if (!btn) return;
+        const ok = await copyText(btn.dataset.copy);
+        if (ok) {
+          btn.classList.add('!text-brand-600');
+          setTimeout(() => btn.classList.remove('!text-brand-600'), 1200);
+        }
+      });
+
+      /* ---------- Contact rows ---------- */
+      $$('[data-contacts] > li').forEach(li => {
+        const { email, phone, display, label, name } = li.dataset;
+        const heading = name || label;
+        li.className = 'flex items-center justify-between gap-3 rounded-2xl bg-cream/80 px-4 py-3 ring-1 ring-stone-200/70';
+        if (email) {
+          li.innerHTML =
+            `<div class="min-w-0">
+               <span class="block text-xs font-semibold uppercase tracking-wider text-stone-500">${esc(heading)}</span>
+               <a href="mailto:${esc(email)}" class="block truncate font-medium text-brand-800 hover:text-accent-dark hover:underline">${esc(email)}</a>
+             </div>
+             <button type="button" class="copy-btn" data-copy="${esc(email)}" aria-label="Copy email address of ${esc(heading)}: ${esc(email)}"><i data-lucide="copy" aria-hidden="true"></i></button>`;
+        } else if (phone) {
+          li.innerHTML =
+            `<div class="min-w-0">
+               <span class="block text-xs font-semibold uppercase tracking-wider text-stone-500">${esc(heading)}</span>
+               <a href="tel:+91${esc(phone.replace(/^0/, ''))}" class="block font-medium text-brand-800 hover:text-accent-dark hover:underline">${esc(display)}</a>
+             </div>
+             <button type="button" class="copy-btn" data-copy="${esc(display)}" aria-label="Copy phone number ${esc(display)}"><i data-lucide="copy" aria-hidden="true"></i></button>`;
+        }
+      });
+
+      /* ---------- Office bearers ---------- */
+      $('#office-bearers').innerHTML = officeBearers.map(p => `
+        <li class="relative rounded-3xl p-6 text-center ring-1 transition hover:-translate-y-1 hover:shadow-soft ${p.featured ? 'bg-brand-700 text-white ring-brand-700' : 'bg-cream ring-stone-100'}">
+          ${p.featured ? '<span class="absolute right-3 top-3 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">Founder</span>' : ''}
+          ${p.photo
+            ? `<img src="${esc(p.photo)}" width="400" height="400" loading="lazy" alt="Portrait of ${esc(p.name)}" class="mx-auto h-24 w-24 rounded-full object-cover ring-4 ${p.featured ? 'ring-amber-300/70' : 'ring-brand-100'}" />`
+            : `<span class="mx-auto grid h-16 w-16 place-items-center rounded-full font-display text-lg font-bold ${p.featured ? 'bg-white/15 text-amber-200' : 'bg-brand-100 text-brand-800'}" aria-hidden="true">${esc(initials(p.name))}</span>`}
+          <p class="mt-4 font-display font-bold leading-snug ${p.featured ? 'text-white' : 'text-brand-900'}">${esc(p.name)}</p>
+          <p class="mt-1 text-sm ${p.featured ? 'text-brand-100' : 'text-accent-dark'} font-medium">${esc(p.role)}</p>
+        </li>`).join('');
+
+      /* ---------- People directory ---------- */
+      const pplTablist = $('[data-tabs="people"]');
+      const pplPanel = $('#people-panel');
+      const pplList = $('#people-list');
+      const pplDesc = $('#people-desc');
+      const pplCount = $('#people-count');
+      const search = $('#people-search');
+      const allCats = [{ id: 'all', label: 'All', desc: 'Everyone who walks with Pratyush — committee members, scientists, doctors, civic leaders and international friends.' }, ...directory];
+      let activeCat = 'committee';
+
+      pplTablist.innerHTML = allCats.map(c => {
+        const n = c.id === 'all' ? directory.reduce((a, d) => a + d.people.length, 0) : c.people.length;
+        return `<button type="button" role="tab" class="ppl-tab" id="ppl-tab-${c.id}" data-cat="${c.id}" aria-controls="people-panel"
+                  aria-selected="${c.id === activeCat}" tabindex="${c.id === activeCat ? 0 : -1}">${esc(c.label)}<span class="ppl-count">${n}</span></button>`;
+      }).join('');
+
+      function personCard(p, catLabel) {
+        const sub = [p.role, p.tag, catLabel].filter(Boolean);
+        return `<li class="fade-in flex items-center gap-3 rounded-2xl bg-white p-3 pr-4 ring-1 ring-stone-100">
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-50 font-display text-sm font-bold text-brand-700" aria-hidden="true">${esc(initials(p.name))}</span>
+          <span class="min-w-0">
+            <span class="block font-medium leading-snug text-brand-900">${esc(p.name)}</span>
+            ${sub.length ? `<span class="block text-xs leading-snug text-stone-500">${sub.map(esc).join(' · ')}</span>` : ''}
+          </span>
+        </li>`;
+      }
+
+      function renderPeople() {
+        const q = search.value.trim().toLowerCase();
+        const cats = activeCat === 'all' ? directory : directory.filter(d => d.id === activeCat);
+        const meta = allCats.find(c => c.id === activeCat);
+        pplDesc.textContent = meta.desc;
+        pplPanel.setAttribute('aria-labelledby', 'ppl-tab-' + activeCat);
+
+        let html = '', total = 0;
+        cats.forEach(cat => {
+          const matches = cat.people.filter(p => !q || [p.name, p.role, p.tag].filter(Boolean).join(' ').toLowerCase().includes(q));
+          total += matches.length;
+          if (!matches.length) return;
+          if (cat.id === 'intl') {
+            const groups = {};
+            matches.forEach(p => (groups[p.tag === 'USA' ? 'USA' : 'U.K. & Scotland'] ||= []).push(p));
+            Object.entries(groups).forEach(([g, list]) => {
+              html += `<h4 class="mb-3 mt-6 font-display text-xs font-bold uppercase tracking-widest text-stone-500 first:mt-0">${activeCat === 'all' ? 'International · ' : ''}${esc(g)}</h4>
+                       <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">${list.map(p => personCard({ name: p.name, role: p.role, tag: g === 'USA' ? '' : p.tag })).join('')}</ul>`;
+            });
+          } else {
+            if (activeCat === 'all') html += `<h4 class="mb-3 mt-6 font-display text-xs font-bold uppercase tracking-widest text-stone-500 first:mt-0">${esc(cat.label)}</h4>`;
+            html += `<ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">${matches.map(p => personCard({ ...p, tag: cat.id === 'isi' ? '' : p.tag })).join('')}</ul>`;
+            if (cat.footnote && !q) html += `<p class="mt-3 text-sm italic text-stone-500">${esc(cat.footnote)}</p>`;
+          }
+        });
+        if (!total) {
+          html = `<div class="rounded-2xl border-2 border-dashed border-stone-200 p-10 text-center text-stone-500">
+                    <p class="font-medium">No one matches “${esc(search.value)}”.</p>
+                    <button type="button" id="clear-search" class="mt-3 text-sm font-semibold text-accent-dark hover:underline">Clear search</button>
+                  </div>`;
+        }
+        pplList.innerHTML = html;
+        pplCount.textContent = `${total} ${total === 1 ? 'person' : 'people'} shown`;
+        const clear = $('#clear-search');
+        if (clear) clear.addEventListener('click', () => { search.value = ''; renderPeople(); search.focus(); });
+      }
+
+      search.addEventListener('input', () => {
+        // When searching, look across everyone for convenience
+        if (search.value.trim() && activeCat !== 'all') selectTab(pplTablist, $('#ppl-tab-all'), false);
+        renderPeople();
+      });
+
+      /* ---------- Generic accessible tabs ---------- */
+      function selectTab(list, tab, focus = true) {
+        const tabs = $$('[role="tab"]', list);
+        tabs.forEach(t => {
+          const on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          if (list.dataset.tabs === 'programs') {
+            const panel = document.getElementById(t.getAttribute('aria-controls'));
+            panel.hidden = !on;
+            if (on) { panel.classList.remove('fade-in'); void panel.offsetWidth; panel.classList.add('fade-in'); }
+          }
+        });
+        if (list.dataset.tabs === 'people') { activeCat = tab.dataset.cat; renderPeople(); }
+        if (focus) tab.focus();
+        tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
+      $$('[data-tabs]').forEach(list => {
+        list.addEventListener('click', e => {
+          const tab = e.target.closest('[role="tab"]');
+          if (tab) selectTab(list, tab, false);
+        });
+        list.addEventListener('keydown', e => {
+          const tabs = $$('[role="tab"]', list);
+          const i = tabs.indexOf(document.activeElement);
+          if (i < 0) return;
+          let next = null;
+          if (['ArrowRight', 'ArrowDown'].includes(e.key)) next = tabs[(i + 1) % tabs.length];
+          else if (['ArrowLeft', 'ArrowUp'].includes(e.key)) next = tabs[(i - 1 + tabs.length) % tabs.length];
+          else if (e.key === 'Home') next = tabs[0];
+          else if (e.key === 'End') next = tabs[tabs.length - 1];
+          if (next) { e.preventDefault(); selectTab(list, next); }
+        });
+      });
+
+      /* ---------- Accordion ---------- */
+      $$('[data-accordion] .acc-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', !open);
+          document.getElementById(btn.getAttribute('aria-controls')).hidden = open;
+        });
+      });
+
+      /* ---------- Mobile menu ---------- */
+      const menuBtn = $('#menu-toggle');
+      const menu = $('#mobile-menu');
+      function setMenu(open) {
+        menuBtn.setAttribute('aria-expanded', open);
+        menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        menu.classList.toggle('hidden', !open);
+        $('#menu-icon-open').classList.toggle('hidden', open);
+        $('#menu-icon-close').classList.toggle('hidden', !open);
+      }
+      menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+      $$('.mobile-link').forEach(a => a.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); } });
+      window.matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+      /* ---------- Header shadow, back-to-top ---------- */
+      const header = $('#site-header');
+      const toTop = $('#to-top');
+      function onScroll() {
+        const y = window.scrollY;
+        header.classList.toggle('shadow-soft', y > 8);
+        header.classList.toggle('border-stone-200', y > 8);
+        const show = y > 600;
+        toTop.classList.toggle('opacity-0', !show);
+        toTop.classList.toggle('translate-y-4', !show);
+        toTop.classList.toggle('pointer-events-none', !show);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---------- Active nav link ---------- */
+      const navMap = { about: 'about', programs: 'programs', gallery: 'gallery', people: 'people', help: 'help', donate: 'donate', contact: 'donate' };
+      const navLinks = $$('.nav-link');
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (!en.isIntersecting) return;
+          const target = navMap[en.target.id];
+          navLinks.forEach(l => l.setAttribute('aria-current', l.getAttribute('href') === '#' + target ? 'true' : 'false'));
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      Object.keys(navMap).forEach(id => { const s = document.getElementById(id); if (s) observer.observe(s); });
+
+      /* ---------- Gallery + lightbox ---------- */
+      const photos = [
+        { src: 'children-2022.jpg', w: 1024, h: 768, cap: 'Our children, 2022' },
+        { src: 'music-class.jpg', w: 1600, h: 1033, cap: 'Music class — tabla and harmonium' },
+        { src: 'study-session.jpg', w: 1600, h: 1200, cap: 'Free coaching class' },
+        { src: 'bhorai-cover.jpg', w: 799, h: 1024, cap: 'BHORAI — our children’s magazine' },
+        { src: 'women-literacy.jpg', w: 1600, h: 778, cap: 'Literacy session for mothers & elder sisters' },
+        { src: 'computer-class.jpg', w: 900, h: 1600, cap: 'Learning on the computer' },
+        { src: 'educational-tour.jpg', w: 1600, h: 778, cap: 'On an educational tour' },
+        { src: 'handicraft-products.jpg', w: 1024, h: 746, cap: 'Handicrafts from the vocational training centre' },
+        { src: 'handicraft5-web.jpg', w: 1600, h: 1060, cap: 'Handmade jute ducks from our handicraft centre' },
+        { src: 'handmade-bag.jpg', w: 660, h: 1152, cap: 'A handmade macramé bag' },
+        { src: 'community-gathering.jpg', w: 1600, h: 778, cap: 'A community gathering' },
+        { src: 'bhorai-art.jpg', w: 797, h: 1024, cap: 'BHORAI artwork' },
+        { src: 'handicraft-display.jpg', w: 1600, h: 898, cap: 'Handicraft products on display' },
+        { src: 'children-group.jpg', w: 767, h: 286, cap: 'The Pratyush family' }
+      ];
+      $('#gallery-grid').innerHTML = photos.map((p, i) => `
+        <li class="break-inside-avoid">
+          <button type="button" class="group relative block w-full overflow-hidden rounded-2xl focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-600/40" data-photo="${i}" aria-label="View larger: ${esc(p.cap)}">
+            <img src="images/${p.src}" width="${p.w}" height="${p.h}" loading="lazy" alt="${esc(p.cap)}" class="h-auto w-full transition duration-500 group-hover:scale-105" />
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-3 pt-8 text-left text-xs font-medium text-white opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100">${esc(p.cap)}</span>
+          </button>
+        </li>`).join('');
+
+      const lb = $('#lightbox'), lbImg = $('#lb-img'), lbCap = $('#lb-cap');
+      let lbIndex = 0, lbReturn = null;
+      function showPhoto(i) {
+        lbIndex = (i + photos.length) % photos.length;
+        const p = photos[lbIndex];
+        lbImg.src = 'images/' + p.src; lbImg.alt = p.cap;
+        lbCap.textContent = `${p.cap}  ·  ${lbIndex + 1} / ${photos.length}`;
+      }
+      function openLb(i, from) { lbReturn = from; showPhoto(i); lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lb-close').focus(); }
+      function closeLb() { lb.hidden = true; document.body.style.overflow = ''; if (lbReturn) lbReturn.focus(); }
+      $('#gallery-grid').addEventListener('click', e => { const b = e.target.closest('[data-photo]'); if (b) openLb(+b.dataset.photo, b); });
+      $('#lb-close').addEventListener('click', closeLb);
+      $('#lb-prev').addEventListener('click', () => showPhoto(lbIndex - 1));
+      $('#lb-next').addEventListener('click', () => showPhoto(lbIndex + 1));
+      lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', e => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') closeLb();
+        else if (e.key === 'ArrowLeft') showPhoto(lbIndex - 1);
+        else if (e.key === 'ArrowRight') showPhoto(lbIndex + 1);
+        else if (e.key === 'Tab') {
+          const f = [$('#lb-close'), $('#lb-prev'), $('#lb-next')];
+          const i = f.indexOf(document.activeElement);
+          e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+        }
+      });
+
+      /* ---------- Init ---------- */
+      $('#year').textContent = new Date().getFullYear();
+      renderPeople();
+      // Re-create icons after dynamic renders and once Lucide loads
+      search.addEventListener('input', refreshIcons);
+      pplTablist.addEventListener('click', refreshIcons);
+      pplTablist.addEventListener('keydown', refreshIcons);
+      if (window.lucide) refreshIcons(); else window.addEventListener('load', refreshIcons);
+    })();
+  </script>
+</body>
+</html>
